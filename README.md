@@ -1,4 +1,4 @@
-# Bluestock Mutual Fund Analytics & Ingestion Engine
+# Mutual Fund Analytics & Ingestion Engine
 
 An enterprise-grade financial data ecosystem engineered to ingest historical mutual fund metrics, synchronize live Net Asset Value (NAV) data via RESTful API integrations, enforce relational schema modeling via SQLite, and generate advanced rolling risk analytics and quantitative investor behavioral metrics.
 
